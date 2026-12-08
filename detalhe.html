@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Livro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark"></span><span>Book Bloom</span></a>
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a class="" href="index.html">Voltar para o inicio</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container section">
+  <section class="detail-layout" id="livro_detalhes"></section>
+</main>
+
+<footer id="contato">
+
+        <div class="rodape-conteudo">
+
+            <h2>Book Bloom<span>.</span></h2>
+
+            <p>
+                Onde novas histórias florescem.
+            </p>
+
+            <p>
+                Entre em contato: contato@bookbloom.com
+            </p>
+
+        </div>
+
+        <div class="rodape-direitos">
+
+            <p>
+                &copy; 2026 Book Bloom. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+<script src="js/script.js"></script>
+<script>
+  window.addEventListener("load",function(e){
+    const livro_detalhes = document.getElementById("livro_detalhes");
+    let url = window.location.search;
+    let pos = url.indexOf("=");
+    let id = url.substring(pos+1);
+    id = Number(id);
+    let item = lista.find(item => item.id == id);
+    livro_detalhes.innerHTML = item.comoDetalhe();
+  });
+</script>
+</body>
+</html>
