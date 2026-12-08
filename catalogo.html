@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | Book Bloom</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Book Bloom</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="index.html#contato">Contato</a>
+    </nav>
+</header>
+
+<main class="secao">
+    <h2>Nosso catálogo</h2>
+    <p>Explore nossos livros e encontre sua próxima leitura.</p>
+
+    <input type="text" id="pesquisa" placeholder="Pesquisar livro...">
+
+    <select id="categoria">
+        <option value="todos">Todas as categorias</option>
+        <option value="romance">Romance</option>
+        <option value="fantasia">Fantasia</option>
+        <option value="suspense">Suspense</option>
+        <option value="ficção">Ficção</option>
+    </select>
+
+    <div id="lista-livros" class="livros"></div>
+</main>
+
+<footer>
+    <h2>Book Bloom</h2>
+    <p>Onde novas histórias florescem.</p>
+    <p>© 2026 Book Bloom. Todos os direitos reservados.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

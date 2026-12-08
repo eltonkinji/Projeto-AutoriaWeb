@@ -1,63 +1,35 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Livro</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do livro | Book Bloom</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header class="site-header">
-  <div class="container nav">
-    <a class="brand" href="index.html"><span class="brand-mark"></span><span>Book Bloom</span></a>
-    <nav class="nav-links" aria-label="Navegação principal">
-      <a class="" href="index.html">Voltar para o inicio</a>
+<header>
+    <h1>Book Bloom</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="index.html#contato">Contato</a>
     </nav>
-  </div>
 </header>
 
-<main class="container section">
-  <section class="detail-layout" id="livro_detalhes"></section>
+<main class="secao">
+    <a href="catalogo.html">← Voltar ao catálogo</a>
+    <section id="livro-detalhes" class="detalhe"></section>
 </main>
 
-<footer id="contato">
-
-        <div class="rodape-conteudo">
-
-            <h2>Book Bloom<span>.</span></h2>
-
-            <p>
-                Onde novas histórias florescem.
-            </p>
-
-            <p>
-                Entre em contato: contato@bookbloom.com
-            </p>
-
-        </div>
-
-        <div class="rodape-direitos">
-
-            <p>
-                &copy; 2026 Book Bloom. Todos os direitos reservados.
-            </p>
-
-        </div>
-
-    </footer>
+<footer>
+    <h2>Book Bloom</h2>
+    <p>Onde novas histórias florescem.</p>
+    <p>© 2026 Book Bloom. Todos os direitos reservados.</p>
+</footer>
 
 <script src="js/script.js"></script>
-<script>
-  window.addEventListener("load",function(e){
-    const livro_detalhes = document.getElementById("livro_detalhes");
-    let url = window.location.search;
-    let pos = url.indexOf("=");
-    let id = url.substring(pos+1);
-    id = Number(id);
-    let item = lista.find(item => item.id == id);
-    livro_detalhes.innerHTML = item.comoDetalhe();
-  });
-</script>
 </body>
 </html>
+
