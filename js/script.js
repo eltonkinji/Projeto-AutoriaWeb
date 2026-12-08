@@ -31,7 +31,12 @@ class Livro {
                 <p><strong>Preço:</strong> R$ ${this.preco.toFixed(2)}</p>
                 <p><strong>Gênero:</strong> ${this.categoria}</p>
                 <p>${this.descricao}</p>
+
+                <button onclick="alert('Livro adicionado ao carrinho!')">
+                    Adicionar ao carrinho
+                </button>
             </div>`;
+            
     }
 }
 

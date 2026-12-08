@@ -194,3 +194,17 @@ footer {
         text-align: center;
     }
 }
+
+.detalhe-info button {
+    background: #82917b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.detalhe-info button:hover {
+    background: #64745f;
+}
